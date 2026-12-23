@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wach Kayn Illimité? Recharge *6 au Maroc</title>
+<meta name="description" content="Recharge *6 : les montants avec réseaux sociaux illimités au Maroc, d'après les sites officiels. Application non officielle.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Alexandria;src:url(alexandria-latin.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:Alexandria;src:url(alexandria-arabic.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+:root{color-scheme:light dark;--bg:#f6f6f3;--text:#141414;--muted:#62615c;--line:#dcdbd4;--go:#0f7a43;--go-bg:#dff2e7;--warn:#8a5200}
+@media(prefers-color-scheme:dark){:root{--bg:#0e0f0e;--text:#f1f1ec;--muted:#a2a29c;--line:#2d2e2c;--go:#5cd08d;--go-bg:#173222;--warn:#e8b24e}}
+*{box-sizing:border-box}
+body{margin:0;position:relative;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 Alexandria,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:1.25rem clamp(1.25rem,5vw,3rem) 3rem;position:relative}
+header{display:flex;justify-content:space-between;align-items:center}
+header img{display:block;width:44px;height:44px}
+button{font:500 1rem Alexandria,sans-serif;color:var(--text);background:none;border:1px solid var(--line);border-radius:99px;min-height:44px;padding:0 1.1rem;cursor:pointer}
+button:hover{border-color:var(--text)}
+:focus-visible{outline:3px solid var(--go);outline-offset:3px}
+.bg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.loop{position:absolute;width:clamp(24rem,58vw,50rem);top:-4rem;inset-inline-end:-4.5rem;color:var(--line);opacity:.65}
+.loop path{stroke-dasharray:1;animation:draw 1.4s ease-out both}
+.loop circle{animation:pop .4s 1.2s ease-out both;transform-origin:404px 148px}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes pop{from{transform:scale(0)}}
+@media(prefers-reduced-motion:reduce){.loop *{animation:none!important}}
+h1{font-weight:700;font-size:clamp(3rem,11.5vw,7.5rem);line-height:1;letter-spacing:-.045em;margin:clamp(3.5rem,10vw,7rem) 0 1.5rem}
+[dir=rtl] h1{letter-spacing:0;max-width:5.5em;line-height:1.3;font-size:clamp(2.75rem,10vw,6.25rem);margin-bottom:2.75rem}
+.lead{font-size:1.25rem;max-width:34ch;margin:0 0 3rem;text-wrap:balance}
+.status{color:var(--muted);margin:0 0 .75rem;min-height:1.65em}
+.status.warn{color:var(--warn)}
+ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--text)}
+li{display:grid;grid-template-columns:minmax(9rem,1fr) 2.4fr 7rem;gap:.75rem 1.5rem;align-items:center;padding:1.35rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.35rem;font-weight:600;margin:0;line-height:1.3}
+.prices{display:flex;flex-wrap:wrap;gap:.5rem;color:var(--muted)}
+.prices b{font-weight:600;color:var(--go);background:var(--go-bg);border-radius:.6rem;padding:.3rem .8rem;white-space:nowrap}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:var(--go)}
+li a{text-align:end;padding:.5rem 0}
+.soon{margin:3rem 0 0;font-weight:600;font-size:1.25rem}
+footer{margin-top:4rem;color:var(--muted);font-size:.9375rem;max-width:62ch}
+footer nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}
+footer nav a{padding:.6rem 0;color:var(--text)}
+@media(max-width:44rem){li{grid-template-columns:1fr auto}.loop{top:-1rem;inset-inline-end:-2.5rem;opacity:.5}.prices{grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+<div class="bg"><svg class="loop" viewBox="0 0 512 512" aria-hidden="true"><mask id="g" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="404" cy="148" r="69" fill="#000"/></mask><g mask="url(#g)"><path pathLength="1" d="M256 256C194 154 78 154 78 256S194 358 256 256S434 154 434 256S318 358 256 256Z" fill="none" stroke="currentColor" stroke-width="54"/></g><circle cx="404" cy="148" r="47" fill="#3fe08a"/></svg></div>
+<div class="wrap">
+<header><img src="icon.svg" alt="" width="44" height="44"><button type="button" id="lang" lang="ar">العربية</button></header>
+<main>
+<h1 data-t="title">Wach Kayn Illimité?</h1>
+<p class="lead" data-t="lead">Recharge *6 : les montants avec réseaux sociaux illimités au Maroc, d'après les sites officiels.</p>
+<p class="status" id="status" role="status">Chargement des offres…</p>
+<ul id="board">
+<li data-op="iam"><h2 data-t="iam">Maroc Telecom</h2><div class="prices"></div><a href="https://www.iam.ma/" rel="noopener">iam.ma</a></li>
+<li data-op="orange"><h2 data-t="orange">Orange</h2><div class="prices"></div><a href="https://www.orange.ma/" rel="noopener">orange.ma</a></li>
+<li data-op="inwi"><h2 data-t="inwi">inwi</h2><div class="prices"></div><a href="https://inwi.ma/" rel="noopener">inwi.ma</a></li>
+</ul>
+<noscript><p>Activez JavaScript pour voir les offres, ou consultez les sites officiels ci-dessus.</p></noscript>
+<p class="soon" data-t="soon">L'application Android arrive bientôt sur Google Play.</p>
+</main>
+<footer>
+<nav><a href="privacy.html" data-t="privacy">Politique de confidentialité</a><a href="mailto:dev.game.univers@gmail.com">dev.game.univers@gmail.com</a></nav>
+<p data-t="disclaimer">Service non officiel, sans lien avec Maroc Telecom, Orange ou inwi. Les offres peuvent changer : confirmez toujours sur le site officiel avant de recharger.</p>
+</footer>
+</div>
+<script>
+const T={
+fr:{title:"Wach Kayn Illimité?",lead:"Recharge *6 : les montants avec réseaux sociaux illimités au Maroc, d'après les sites officiels.",iam:"Maroc Telecom",orange:"Orange",inwi:"inwi",soon:"L'application Android arrive bientôt sur Google Play.",privacy:"Politique de confidentialité",disclaimer:"Service non officiel, sans lien avec Maroc Telecom, Orange ou inwi. Les offres peuvent changer : confirmez toujours sur le site officiel avant de recharger.",loading:"Chargement des offres…",updated:"Mis à jour le ",stale:"Données pas à jour. Vérifiez sur le site officiel avant de recharger. Dernière mise à jour : ",error:"Impossible de charger les offres. Consultez les sites officiels.",none:"Pas d'illimité pour le moment",unknown:"Vérification impossible, voir le site officiel",dh:" Dh",locale:"fr-MA"},
+ar:{title:"واش كاين ليميتي؟",lead:"تعبئة \u2066*6\u2069: المبالغ التي تمنح شبكات اجتماعية غير محدودة في المغرب، حسب المواقع الرسمية.",iam:"اتصالات المغرب",orange:"أورنج",inwi:"إنوي",soon:"تطبيق أندرويد قريبًا على Google Play.",privacy:"سياسة الخصوصية",disclaimer:"خدمة غير رسمية، لا علاقة لها باتصالات المغرب أو أورنج أو إنوي. قد تتغير العروض: تأكد دائمًا من الموقع الرسمي قبل التعبئة.",loading:"جارٍ تحميل العروض…",updated:"آخر تحديث: ",stale:"البيانات غير محدّثة. تحقق من الموقع الرسمي قبل التعبئة. آخر تحديث: ",error:"تعذر تحميل العروض. راجع المواقع الرسمية.",none:"لا يوجد عرض غير محدود حاليًا",unknown:"تعذر التحقق، راجع الموقع الرسمي",dh:" درهم",locale:"ar-MA"}};
+const $=s=>document.querySelector(s);
+let lang=location.hash==="#ar"?"ar":"fr",data=null,failed=false;
+function render(){
+  const t=T[lang],root=document.documentElement;
+  root.lang=lang;root.dir=lang==="ar"?"rtl":"ltr";document.title=t.title;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  const b=$("#lang");b.textContent=lang==="ar"?"Français":"العربية";b.lang=lang==="ar"?"fr":"ar";
+  const st=$("#status");let stale=false;
+  if(data){
+    const d=new Date(data.generated_at);
+    stale=!(Date.now()-d<3*3600e3);
+    st.textContent=(stale?t.stale:t.updated)+d.toLocaleString(t.locale,{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
+  }else st.textContent=failed?t.error:t.loading;
+  st.classList.toggle("warn",failed||stale);
+  document.querySelectorAll("[data-op]").forEach(li=>{
+    const box=li.querySelector(".prices"),op=data&&data.operators[li.dataset.op];
+    box.replaceChildren();
+    if(!data)return;
+    if(!op||!op.ok){box.textContent=t.unknown;return}
+    if(/^https:\/\//.test(op.url))li.querySelector("a").href=op.url;
+    const p=op.offers.filter(o=>o.unlimited_social===true).map(o=>Number(o.price_dh)).sort((x,y)=>x-y);
+    if(!p.length){box.textContent=t.none;return}
+    p.forEach(n=>{const c=document.createElement("b");c.textContent=n+t.dh;box.append(c)});
+  });
+}
+$("#lang").onclick=()=>{lang=lang==="ar"?"fr":"ar";history.replaceState(null,"",lang==="ar"?"#ar":location.pathname);render()};
+render();
+fetch("https://raw.githubusercontent.com/issammanhub/wach-kayn-data/data/status.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{if(!j.operators)throw 0;data=j}).catch(()=>{failed=true}).finally(render);
+</script>
+</body>
+</html>
